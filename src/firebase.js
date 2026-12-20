@@ -10,7 +10,7 @@ import { getAuth, GoogleAuthProvider } from "firebase/auth";
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyDys1ED4PMVvXneoxbbPxaFHVVDcJ98T2A",
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
   authDomain: "foodsharecloud.firebaseapp.com",
   projectId: "foodsharecloud",
   storageBucket: "foodsharecloud.firebasestorage.app",

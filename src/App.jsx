@@ -173,7 +173,7 @@ export default function App() {
     <div style={{ maxWidth: "800px", margin: "2rem auto", fontFamily: "sans-serif", padding: "0 1rem" }}>
       <header style={{ display: "flex", justifyContent: "space-between", alignItems: "center", borderBottom: "1px solid #ddd", paddingBottom: "1rem", marginBottom: "1.5rem" }}>
         <div>
-          <h1 style={{ margin: 0 }}>FoodShareCloud</h1>
+          <h1 style={{ margin: 0 }}>FoodShareCloud</h1> <br />
           <small>
             Signed in as <strong>{userProfile.name}</strong> ({userProfile.role.toUpperCase()})
           </small>
