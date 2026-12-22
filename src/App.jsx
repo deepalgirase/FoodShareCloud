@@ -195,7 +195,7 @@ export default function App() {
       {userProfile.role === "donor" && (
         <>
           <form onSubmit={handleAddDonation} style={{ display: "grid", gap: "0.75rem", marginBottom: "2rem" }}>
-            <h3>Post a New Food Donation</h3>
+            <h3>Post a New Food Donation</h3> <br />
             <input type="text" placeholder="Food Name (e.g., Vegetable Pulao)" value={foodName} onChange={(e) => setFoodName(e.target.value)} required />
             <select value={category} onChange={(e) => setCategory(e.target.value)}>
               <option value="Cooked Food">Cooked Food</option>
@@ -248,7 +248,7 @@ export default function App() {
       {/* NGO SECTION */}
       {userProfile.role === "ngo" && (
         <div style={{ marginBottom: "2rem" }}>
-          <h3>My Submitted Requests ({myNgoRequests.length})</h3>
+          <h3>My Submitted Requests ({myNgoRequests.length})</h3> <br />
           {myNgoRequests.map((req) => (
             <div key={req.id} style={{ border: "1px solid #ddd", padding: "0.75rem", borderRadius: "6px", marginBottom: "0.5rem" }}>
               <strong>{req.foodName}</strong> — {req.requestedQuantity} meals • Status: <strong>{req.status.toUpperCase()}</strong>
@@ -261,7 +261,7 @@ export default function App() {
       {/* VOLUNTEER SECTION */}
       {userProfile.role === "volunteer" && (
         <div style={{ marginBottom: "2rem" }}>
-          <h3>Available Pickup Tasks ({openVolunteerTasks.length})</h3>
+          <h3>Available Pickup Tasks ({openVolunteerTasks.length})</h3> <br />
           {openVolunteerTasks.length === 0 ? (
             <p>No unassigned pickups right now.</p>
           ) : (
@@ -292,7 +292,7 @@ export default function App() {
             })
           )}
 
-          <h3>My Deliveries ({myVolunteerDeliveries.length})</h3>
+          <h3>My Deliveries ({myVolunteerDeliveries.length})</h3> <br />
           {myVolunteerDeliveries.map((del) => (
             <div key={del.id} style={{ border: "1px solid #888", padding: "0.85rem", borderRadius: "8px", marginBottom: "0.75rem" }}>
               <strong>{del.foodName}</strong> ({del.quantity} meals) → <strong>{del.ngoName}</strong><br />
@@ -313,7 +313,7 @@ export default function App() {
       {/* LIVE DONATIONS FEED (NON-ADMIN ROLES) */}
       {userProfile.role !== "admin" && (
         <>
-          <h2>Live Donations ({donations.length})</h2>
+          <h2>Live Donations ({donations.length})</h2> <br />
           <ul style={{ listStyle: "none", padding: 0, display: "grid", gap: "0.75rem" }}>
             {donations.map((item) => {
               const expiry = getExpiryInfo(item.expiryAt);
